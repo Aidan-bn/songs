@@ -11,7 +11,7 @@ class Destinations {
 }
 
 List<Destinations> allPages = <Destinations>[
-  Destinations(name: "News", icon: Icons.home),
-  Destinations(name: "Songs", icon: Icons.music_note),
-  Destinations(name: "Lessons", icon: Icons.class_)
+  Destinations(name: "News", icon: Icons.notification_add),
+  Destinations(name: "Songs", icon: Icons.list),
+  Destinations(name: "Lessons", icon: Icons.book)
 ];
